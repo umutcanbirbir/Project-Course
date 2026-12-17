@@ -55,10 +55,10 @@ Project ID: **2026-LA-04**
 <!-- @set-scale 100% -->
 ## Initial technical proposal
 
-- Oracle Database with SQL and PL/SQL.
-- Python and FastAPI for the application layer.
-- python-oracledb for database access.
-- Simple HTML pages with CSS and Jinja2.
+- **Oracle SQL / PL/SQL:** store data and enforce rules.
+- **Python / FastAPI:** connect the website to database routines.
+- **python-oracledb:** handle the Oracle connection.
+- **HTML / CSS / Jinja2:** build simple pages for customers and staff.
 
 <!-- Sources: ./02-specification.md; https://python-oracledb.readthedocs.io/en/latest/user_guide/installation.html; https://fastapi.tiangolo.com/advanced/templates/ -->
 
@@ -134,9 +134,9 @@ Project ID: **2026-LA-04**
 <!-- @set-scale 100% -->
 ## Semester-2 implementation plan
 
-- **Weeks 1–2:** Verify Oracle and the Python connection.
-- **Weeks 3–4:** Complete the ERD and schema scripts.
-- **Weeks 5–6:** Build and test the reservation MVP.
+- **Week 1:** Schema, seed data and environment setup.
+- **Weeks 2–3:** Customer pages and safe reservation MVP.
+- **Weeks 4–5:** Operator entry/exit and tested fee calculation.
 
 <!-- @scale 85% -->
 Proposed schedule, subject to course dates and feedback.
@@ -147,10 +147,10 @@ Proposed schedule, subject to course dates and feedback.
 <!-- @set-scale 100% -->
 ## Later milestones
 
-- **Weeks 7–8:** Entry/exit and fee calculation.
-- **Weeks 9–10:** Subscriptions, payments and maintenance.
-- **Weeks 11–12:** Reports, test data and benchmarks.
-- **Weeks 13–14:** Improvements, fixes and documentation.
+- **Weeks 6–7:** Subscriptions, demo payments and maintenance.
+- **Weeks 8–10:** Test data, 12 queries and transaction benchmarks.
+- **Weeks 11–12:** Optimize 5 queries and run integration tests.
+- **Weeks 13–14:** Fixes, documentation and presentation practice.
 
 ---
 
